@@ -1,0 +1,91 @@
+<html>
+    <head>
+        <title> Food Menu</title>
+        <style>
+            body{
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                background-color: rgba(255, 255, 220, 0.439);
+                text-align: center;
+                padding: 30px;
+            }
+            h1{
+                color: orange;
+            }
+            h1+p{
+                color: orangered;
+                border-radius: 8px;
+                background-color: cornsilk;
+                padding: 10px 20px;
+                display: inline-block;
+            }
+            ul{
+                padding: 0;
+                margin-top: 20px;
+            }
+            ul>li{
+                list-style: none;
+                font-size: 18px;
+                font-weight: bold;
+                color: orange;
+                background-color: cornsilk;
+                border-radius: 8px;
+                width: 260px;
+                padding: 10px 20px;
+                margin: 6px auto;
+                font-family: 'Times New Roman', Times, serif;
+            }
+            ul li:nth-child(3){
+                background-color: pink;
+            }
+            .c1::first-letter{
+                font-size: 220%;
+                color: black;
+                font-weight: bolder;
+            }
+            .c2{
+                margin-top:25px;
+            }
+            a{
+                text-decoration: none;
+                font-size: 15px;
+                margin: 0 12px;
+                padding: 8px 18px;
+                border: 2px solid black;
+                border-radius: 8px;
+                color: red;
+            }
+            a:hover{
+                background-color: lightblue;
+                color: black;
+            }
+        </style>
+    </head>
+    <body>
+        <h1> Food Menu </h1>
+        <p> pick your favorite dish </p>
+        <ul>
+            <li>
+                Burger
+            </li>
+            <li>
+                Pizza
+            </li>
+            <li>
+                Quesadilla
+            </li>
+            <li>
+                pasta
+            </li>
+            <li>
+                noodles
+            </li>
+            <li>
+                dumplings
+            </li>
+        </ul>
+        <p class="c1"> Join us for amazing flavours</p>
+        <div class="c2">
+            <a href="#">order.</a>
+        </div>
+    </body>
+</html> 
